@@ -58,6 +58,17 @@
           .ds-menu-item {
             // define here the style for second-level navbar menu items
             padding: var(--ds-navbar-dropdown-item-vertical-padding) var(--ds-navbar-dropdown-item-horizontal-padding);
+
+            // The dropdown panel (--ds-navbar-dropdown-bg) is white, not orange like the
+            // top-level toggle, so it can't reuse --ds-navbar-link-color (also white) or
+            // its text becomes invisible. Override with the same dark color + gray hover
+            // background already used by the "Colecciones" dropdown (navy row).
+            color: var(--ds-expandable-navbar-link-color) !important;
+
+            &:hover, &:focus {
+              color: var(--ds-expandable-navbar-link-color-hover) !important;
+              background-color: var(--bs-gray-200, #e9ecef);
+            }
           }
         }
 
