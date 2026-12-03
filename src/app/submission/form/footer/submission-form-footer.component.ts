@@ -117,6 +117,22 @@ export class SubmissionFormFooterComponent implements OnChanges {
   }
 
   /**
+   * Open the deposit agreement modal and dispatch the deposit action if accepted
+   */
+  public confirmDeposit(content) {
+    this.modalService.open(content, { size: 'lg' }).result.then(
+      (result) => {
+        if (result === 'ok') {
+          this.submissionService.dispatchDeposit(this.submissionId);
+        }
+      },
+      () => {
+        // modal dismissed, do nothing
+      },
+    );
+  }
+
+  /**
    * Dispatch a submission discard action
    */
   public confirmDiscard(content) {

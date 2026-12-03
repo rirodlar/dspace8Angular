@@ -6527,6 +6527,34 @@
 
   "submission.general.deposit": "Deposit",
 
+  "submission.general.deposit.agreement.title": "Publication agreement",
+
+  "submission.general.deposit.agreement.intro": "By publishing my submission, I accept the following conditions:",
+
+  "submission.general.deposit.agreement.item1": "I declare that I have contributed directly to the intellectual content of the manuscript and that I have the necessary attributions to authorize its deposit in the SIC Institutional Repository.",
+
+  "submission.general.deposit.agreement.item2": "I declare that the publication corresponds to an original academic/scientific work and that its content has not been invented, manipulated or plagiarized, in accordance with the principles of research and scientific publication integrity.",
+
+  "submission.general.deposit.agreement.item3": "I declare that I have reviewed the publication and self-archiving policies of the corresponding publisher or journal in <a href=\"https://openpolicyfinder.jisc.ac.uk/\" target=\"_blank\" rel=\"noopener noreferrer\">Open Policy Finder</a> and that I have verified that these authorize the deposit of the manuscript in an institutional repository, in accordance with the conditions established by said publisher.",
+
+  "submission.general.deposit.agreement.item4": "I commit to depositing, at minimum, the accepted version of the manuscript (Accepted Manuscript or Postprint), corresponding to the final version approved by peer review and therefore by the journal, prior to its layout and official publication, respecting the applicable editorial conditions.",
+
+  "submission.general.deposit.agreement.item5": "I declare that I know and comply with the conditions established by the publisher for the deposit and dissemination of the manuscript, including embargo periods, license conditions and any other requirement related to self-archiving.",
+
+  "submission.general.deposit.agreement.item6": "I declare that the deposit of the manuscript in the SIC Institutional Repository does not infringe intellectual or industrial property rights, copyright, third-party rights, confidentiality agreements or other legally protected provisions.",
+
+  "submission.general.deposit.agreement.item7": "I understand and accept that access to and availability of the manuscript in the SIC Institutional Repository will be subject to the self-archiving conditions, licenses and any embargo periods established by the publisher or journal.",
+
+  "submission.general.deposit.agreement.item8": "I declare that the information and background provided during the deposit process are truthful and that I am responsible for the version of the manuscript and the files I submit to the repository.",
+
+  "submission.general.deposit.agreement.item9": "I authorize the Universidad de Santiago de Chile to incorporate, preserve, manage and disseminate the manuscript in the SIC Institutional Repository, without this implying a transfer of the moral right of my copyright.",
+
+  "submission.general.deposit.agreement.item10": "I commit to providing the necessary background to demonstrate compliance with editorial policies and to collaborate with the institutional team responsible for the repository in case clarifications or additional documentation are required.",
+
+  "submission.general.deposit.agreement.cancel": "Cancel",
+
+  "submission.general.deposit.agreement.accept": "I accept and deposit",
+
   "submission.general.discard.confirm.cancel": "Cancel",
 
   "submission.general.discard.confirm.info": "This operation can't be undone. Are you sure?",

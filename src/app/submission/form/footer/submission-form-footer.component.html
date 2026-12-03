@@ -51,7 +51,7 @@
               [attr.data-test]="'deposit' | dsBrowserOnly"
               class="btn btn-success"
               [dsBtnDisabled]="(processingSaveStatus | async) || (processingDepositStatus | async)"
-              (click)="deposit($event)">
+              (click)="$event.preventDefault();confirmDeposit(depositContent)">
         <span><i class="fas fa-plus"></i> {{'submission.general.deposit' | translate}}</span>
       </button>
     </div>
@@ -71,5 +71,33 @@
   <div class="modal-footer space-children-mr">
     <button type="button" id="discard_cancel" class="btn btn-secondary" (click)="c('cancel')">{{'submission.general.discard.confirm.cancel' | translate}}</button>
     <button type="button" id="discard_submit" class="btn btn-danger" (click)="c('ok')">{{'submission.general.discard.confirm.submit' | translate}}</button>
+  </div>
+</ng-template>
+
+<ng-template #depositContent let-c="close" let-d="dismiss">
+  <div class="modal-header">
+    <h4 class="modal-title">{{'submission.general.deposit.agreement.title' | translate}}</h4>
+    <button type="button" class="close" aria-label="Close" (click)="d('cancel')">
+      <span aria-hidden="true">&times;</span>
+    </button>
+  </div>
+  <div class="modal-body">
+    <p>{{'submission.general.deposit.agreement.intro' | translate}}</p>
+    <ul>
+      <li>{{'submission.general.deposit.agreement.item1' | translate}}</li>
+      <li>{{'submission.general.deposit.agreement.item2' | translate}}</li>
+      <li [innerHTML]="'submission.general.deposit.agreement.item3' | translate"></li>
+      <li>{{'submission.general.deposit.agreement.item4' | translate}}</li>
+      <li>{{'submission.general.deposit.agreement.item5' | translate}}</li>
+      <li>{{'submission.general.deposit.agreement.item6' | translate}}</li>
+      <li>{{'submission.general.deposit.agreement.item7' | translate}}</li>
+      <li>{{'submission.general.deposit.agreement.item8' | translate}}</li>
+      <li>{{'submission.general.deposit.agreement.item9' | translate}}</li>
+      <li>{{'submission.general.deposit.agreement.item10' | translate}}</li>
+    </ul>
+  </div>
+  <div class="modal-footer space-children-mr">
+    <button type="button" id="deposit_cancel" class="btn btn-secondary" (click)="c('cancel')">{{'submission.general.deposit.agreement.cancel' | translate}}</button>
+    <button type="button" id="deposit_accept" class="btn btn-success" (click)="c('ok')">{{'submission.general.deposit.agreement.accept' | translate}}</button>
   </div>
 </ng-template>
